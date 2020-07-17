@@ -2,7 +2,7 @@
 Este documento descreve as principais diretrizes a serem seguidas durante o desenvolvimento do projeto da disciplina de Metodologia Científica do curso de Ciência da Computação (UFCG).
 
 ## Visão Geral
-O projeto da disciplina visa o exercício das práticas de metodologia científica discutidas dentro e fora de sala de aula durante o curso da disciplina. Em especial, espera-se que os alunos sejam capazes de realizar análises exploratórias sobre um conjunto de dados previamente coletado, de forma que sejam respondidas perguntas de pesquisa escolhidas pelos próprios alunos. Ao final da análise, deseja-se ainda que os resultados obtidos durantes as etapas anteriores sejam reportados em forma de artigo científico.
+O projeto da disciplina visa o exercício das práticas de metodologia científica discutidas dentro e fora de sala de aula durante o curso da disciplina. Em especial, espera-se que os alunos sejam capazes de realizar análises descritivas e inferenciais sobre um conjunto de dados previamente coletado, de forma que sejam respondidas perguntas de pesquisa escolhidas pelos próprios alunos. Ao final da análise, deseja-se ainda que os resultados obtidos durantes as etapas anteriores sejam reportados em forma de artigo científico.
 
 ## Objetivos
 O desenvolvimento desse projeto possui os seguintes objetivos específicos:
