@@ -19,9 +19,28 @@ A coleta dos dados será auxiliada pelo [Song Metadata Crawler](https://github.c
 Muito embora sejam fornecidos [alguns exemplos de subconjuntos de dados obtidos mediante manipulação do crawler](https://github.com/felipevieira/song-metadata-crawler/tree/master/samples), recomenda-se que os próprios alunos manipulem a ferramenta (e seus filtros suportados - ver documentação do crawler) para criar suas próprias bases de dados personalizadas. **Importante!** Após realizar o crawling dos seus dados personalizados, certifiquem-se que um número razoável de músicas foram obtidas, pois a base de dados MusicBrainz ainda possui poucas informações sobre contextos musicais específicos (e.g., música brasileira). Um número muito reduzido de músicas pode resultar em uma fraca generalização das respostas encontradas para as perguntas de pesquisa.
 
 ## Perguntas de Pesquisa
+Os dados escolhidos para análise devem servir como base para a definição das perguntas de pesquisa. Os alunos devem fazer uso de técnicas de análise estatística para buscar respostas para questionamentos como:
+
+1. Quais foram os tons mais usados por artistas de pop/rock durante os anos 80? Houve diferença da década de 1980 para a década de 1990?
+2. O BPM (beats per minute) de uma música eletrônica exerce influência sobre o quão dançável (danceability) essa música é?
+3. Pode-se afirmar que as músicas de heavy metal ficaram mais energéticas com o passar das décadas?
+4. Uma vez conhecidas as características acústicas de uma música, é possível estimar o quão viva (liveness) uma música é?
+
+Essa lista de perguntas não é exaustiva e deve se adaptar à natureza dos dados coletados por cada grupo. Espera-se que cada projeto responda de 4 a 6 perguntas de pesquisa.
 
 ## Análise
+As perguntas de pesquisa definidas por cada grupo devem ser respondidas por intermédio da aplicação de técnicas de análise estatística descritivas e inferenciais. A análise descritiva resume-se à sumarização de uma amostra populacional e pode ajudar a responder a perguntas como a #1 sugerida na seção anterior. Por outra lado, o objetivo da análise inferencial é generalizar comportamentos de uma população, tendo como base a maneira como uma amostra dessa mesma população se comporta. No nosso caso, analisando-se uma amostra de músicas de eletrônicas, podemos verificar como a influência BPM-danceability se comporta, podendo então generalizar esse mesmo comportamento para todas as outras músicas.
+
+Sendo assim, é esperado que os alunos usem métodos como estatística descritiva, intervalos de confiança, regressão linear, etc. para responder suas perguntas de pesquisa. **Importante**! Grupos que optarem pela aplicação de técnicas de regressão linear devem verificar também a eficácia dos modelos criados. Isso implica na utilização de alguma métrica de erro (MAE - Mean Average Error, MSE - Mean Squared Error, RMSE - Root Mean Square Error, etc.) que consiga medir o quão as estimativas geradas pelos modelos estão próximas da linha de regressão (i.e., o quão bem o modelo é capaz de estimar variáveis de saída)
 
 ## Escrita de Artigo
+
+Todos os resultados obtidos durante o desenvolvimento do projeto devem ser reportados na forma de um artigo científico. Os alunos devem utilizar a experiência adquirida durante as atividades da disciplina de Metodologia Científica para discernirem sobre a melhor estrutura que documento deve ter. Além de estudos relacionados à temática estudada, espera-se que os alunos descrevam as perguntas de pesquisa e toda a metodologia de análise empregada, incluindo aí tanto a natureza dos dados análisados quanto os métodos estatísticos empregados. Por fim (e não menos importante), devem ser elencadas todas as respostas encontradas durante a fase de análise, seguidas de uma breve conclusão a respeito do estudo realizado.
+
+A Computação Musical possui algumas conferências bastante influentes e cujas publicações podem ser usadas como modelos de artigo científicos. Abaixo segue uma lista não-exaustiva dessas conferências (lista completa pode ser encontrada [aqui](http://conferences.smcnetwork.org/)):
+
+* [The International Society for Music Information Retrieval (ISMIR)](https://www.ismir.net/) 
+* [Sound and Music Computing](http://www.smcnetwork.org)
+* [Simpósio Brasileiro de Computação Musical](https://www.sbc.org.br/2-uncategorised/1811-sbcm-simposio-brasileiro-de-computacao-musical)
 
 ## Avaliação
