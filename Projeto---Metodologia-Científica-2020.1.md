@@ -32,7 +32,6 @@ Essa lista de perguntas não é exaustiva e deve se adaptar à natureza dos dado
 As perguntas de pesquisa definidas por cada grupo devem ser respondidas por intermédio da aplicação de técnicas de análise estatística descritivas e inferenciais. A análise descritiva resume-se à sumarização de uma amostra populacional e pode ajudar a responder a perguntas como a #1 sugerida na seção anterior. Por outra lado, o objetivo da análise inferencial é generalizar comportamentos de uma população, tendo como base a maneira como uma amostra dessa mesma população se comporta. No nosso caso, analisando-se uma amostra de músicas eletrônicas, podemos verificar como a influência BPM-danceability se comporta, podendo então generalizar esse mesmo comportamento para todas as outras músicas, respondendo assim a pergunta #2.
 
 Sendo assim, é esperado que os alunos usem métodos estatísticos (e.g., estatística descritiva, intervalos de confiança, regressão linear) para responder suas perguntas de pesquisa. 
-
 **Importante**! Grupos que optarem pela aplicação de técnicas de regressão linear devem verificar também a eficácia dos modelos criados. Isso implica na utilização de alguma métrica de erro (e.g., MAE - _Mean Average Error_, MSE - _Mean Squared Error_, RMSE - _Root Mean Square Error_) que consiga medir o quão as estimativas geradas pelos modelos estão próximas da linha de regressão (i.e., o quão bem o modelo é capaz de estimar variáveis de saída).
 
 ## Escrita de Artigo
