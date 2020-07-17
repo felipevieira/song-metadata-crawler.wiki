@@ -44,3 +44,10 @@ A Computação Musical possui algumas conferências bastante influentes e cujas 
 * [Simpósio Brasileiro de Computação Musical](https://www.sbc.org.br/2-uncategorised/1811-sbcm-simposio-brasileiro-de-computacao-musical)
 
 ## Avaliação
+
+Os projetos serão avaliados de acordo com a qualidade dos resultados coletados. Isso inclui, dentre outros fatores:
+
+* Coleções de dados personalizadas e grandes o bastante para permitir a generalização dos resultados;
+* Perguntas de pesquisa bem concebidas, e cujas respostas despertem discussões frutíferas;
+* Análises completas e coerentes. Devem ser escolhidos os métodos estatísticos mais indicados para a resposta de cada pergunta de pesquisa;
+* Artigos científicos bem escritos, reportando de maneira objetiva todas atividades desenvolvidas.
